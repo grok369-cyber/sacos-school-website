@@ -68,6 +68,8 @@ export default function ContactPage() {
             <p className="text-xs font-bold uppercase tracking-[.2em] text-[#cfe2d7]">Social</p>
             <a className="mt-3 block font-semibold text-white hover:text-[#cfe2d7]" href="https://www.facebook.com/p/SAVIO-College-School-Kawempe-100063609622634/">Facebook · SAVIO College School-Kawempe</a>
             <p className="mt-2 text-sm text-white/70">YouTube · SAVIO CHANNEL (@saviochannel5042)</p>
+            <a className="mt-3 block font-semibold text-white hover:text-[#cfe2d7]" href="https://https://www.tiktok.com/@saviosecondaryschool/">tiktok · SAVIO College School-Kawempe</a>
+            <p className="mt-2 text-sm text-white/70">Tiktok · SAVIO CHANNEL (@saviosecondaryschool)</p>
           </div>
         </div>
       </section>
